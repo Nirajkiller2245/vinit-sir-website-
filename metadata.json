@@ -1,0 +1,6 @@
+{
+  "name": "Kyealta",
+  "description": "State-of-the-art corporate and healthcare advocacy landing page featuring high-contrast interactive layout panels, embedded ambient loop video frame translation, and real-time community engagement logs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
