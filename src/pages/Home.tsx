@@ -593,7 +593,7 @@ export default function Home() {
         <div className="max-w-7xl mx-auto flex flex-col gap-10">
           
           {/* Header Row */}
-          <div className="flex items-end justify-between w-full">
+          <div className="flex flex-col sm:flex-row sm:items-end justify-between w-full gap-4">
             <div className="text-left">
               <span className="text-[11px] font-black text-neutral-400 tracking-widest mb-2 block uppercase font-mono">
                 • Explore Facilitation
@@ -604,7 +604,7 @@ export default function Home() {
             </div>
             
             {/* Custom styled control arrows */}
-            <div className="flex gap-2">
+            <div className="flex gap-2 shrink-0">
               <button 
                 onClick={() => setActiveTestimonialPage((prev) => (prev > 0 ? prev - 1 : 1))}
                 className="w-9 h-9 rounded-full border border-neutral-300 flex items-center justify-center text-[#111611] hover:bg-neutral-55 transition-colors bg-white shadow-3xs"
@@ -665,7 +665,7 @@ export default function Home() {
               
               {/* Profile Card 1 */}
               <div className="relative flex flex-col items-center group">
-                <div className="w-full h-[335px] bg-[#0082e6]/20 rounded-[2.5rem] overflow-hidden relative border border-[#0082e6]/30 shadow-xs">
+                <div className="w-full h-[280px] sm:h-[335px] bg-[#0082e6]/20 rounded-[2.5rem] overflow-hidden relative border border-[#0082e6]/30 shadow-xs">
                   <img 
                     src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=450&fit=crop&q=80" 
                     alt="Clinical Specialist" 
@@ -694,7 +694,7 @@ export default function Home() {
 
               {/* Profile Card 2 */}
               <div className="relative flex flex-col items-center group">
-                <div className="w-full h-[335px] bg-[#0082e6]/20 rounded-[2.5rem] overflow-hidden relative border border-[#0082e6]/30 shadow-xs">
+                <div className="w-full h-[280px] sm:h-[335px] bg-[#0082e6]/20 rounded-[2.5rem] overflow-hidden relative border border-[#0082e6]/30 shadow-xs">
                   <img 
                     src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=450&fit=crop&q=80" 
                     alt="Senior Counsel Specialist" 

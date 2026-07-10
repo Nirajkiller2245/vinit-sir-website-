@@ -52,11 +52,11 @@ export const Card = ({
           scale,
           top: `calc(-5vh + ${i * 25}px)`,
         }}
-        className={`flex flex-col relative -top-[25%] h-[450px] w-[70%] rounded-3xl p-10 origin-top border border-neutral-200/20 shadow-2xl overflow-hidden`}
+        className={`flex flex-col relative -top-[25%] h-auto min-h-[350px] md:h-[450px] w-[95%] md:w-[70%] rounded-3xl p-6 md:p-10 origin-top border border-neutral-200/20 shadow-2xl overflow-hidden`}
       >
-        <h2 className="text-3xl font-bold tracking-tight text-[#111611]">{title}</h2>
-        <div className={`flex h-full mt-6 gap-10`}>
-          <div className={`w-[45%] relative top-[5%]`}>
+        <h2 className="text-2xl md:text-3xl font-bold tracking-tight text-[#111611]">{title}</h2>
+        <div className={`flex flex-col md:flex-row h-full mt-4 md:mt-6 gap-6 md:gap-10`}>
+          <div className={`w-full md:w-[45%] relative md:top-[5%]`}>
             <p className="text-base text-neutral-800 font-medium leading-relaxed">{description}</p>
             <span className="flex items-center gap-2 pt-6">
               <a
@@ -82,7 +82,7 @@ export const Card = ({
           </div>
 
           <div
-            className={`relative w-[55%] h-full rounded-2xl overflow-hidden shadow-inner border border-neutral-900/10`}
+            className={`relative w-full h-48 md:w-[55%] md:h-full rounded-2xl overflow-hidden shadow-inner border border-neutral-900/10`}
           >
             <motion.div
               className={`w-full h-full`}

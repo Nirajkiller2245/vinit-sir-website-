@@ -397,7 +397,7 @@ function ServiceItem({ icon, secondaryIcon, title, description, variants, delay,
         </h3>
       </motion.div>
       <motion.p
-        className="text-[13px] text-neutral-500 leading-relaxed pl-[4.5rem]"
+        className="text-[13px] text-neutral-500 leading-relaxed pl-14 sm:pl-[4.5rem]"
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ duration: 0.6, delay: delay + 0.4 }}
@@ -405,7 +405,7 @@ function ServiceItem({ icon, secondaryIcon, title, description, variants, delay,
         {description}
       </motion.p>
       <motion.div
-        className="mt-3 pl-[4.5rem] flex items-center text-[#0082e6] text-[11px] font-bold uppercase tracking-widest opacity-0 group-hover:opacity-100 transition-opacity duration-300"
+        className="mt-3 pl-14 sm:pl-[4.5rem] flex items-center text-[#0082e6] text-[11px] font-bold uppercase tracking-widest opacity-0 group-hover:opacity-100 transition-opacity duration-300"
         initial={{ opacity: 0 }}
         animate={{ opacity: 0 }}
       >

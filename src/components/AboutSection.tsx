@@ -26,7 +26,7 @@ export default function AboutSection() {
             </div>
 
             {/* Floating Card */}
-            <div className="absolute -bottom-8 -right-8 md:-right-12 bg-white text-[#111611] p-6 rounded-3xl shadow-2xl border border-neutral-100 max-w-[240px]">
+            <div className="relative sm:absolute -bottom-4 sm:-bottom-8 left-4 right-4 sm:left-auto sm:-right-8 md:-right-12 bg-white text-[#111611] p-5 sm:p-6 rounded-3xl shadow-2xl border border-neutral-100 max-w-none sm:max-w-[240px] mt-4 sm:mt-0">
               <div className="flex items-center gap-3 mb-2">
                 <div className="w-10 h-10 bg-[#0EA5E9]/10 rounded-full flex items-center justify-center">
                   <ShieldCheck className="w-5 h-5 text-[#0EA5E9]" />

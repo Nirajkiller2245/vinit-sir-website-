@@ -83,7 +83,7 @@ export default function GlobalPresenceMap({ locations }: GlobalMapProps) {
       </div>
 
       <div className="w-full max-w-6xl mx-auto px-6 relative">
-        <div className="w-full h-[500px] rounded-[2.5rem] overflow-hidden border border-neutral-200/50 shadow-sm relative bg-[#FAF9F6]">
+        <div className="w-full h-[280px] sm:h-[380px] md:h-[500px] rounded-[1.5rem] sm:rounded-[2rem] md:rounded-[2.5rem] overflow-hidden border border-neutral-200/50 shadow-sm relative bg-[#FAF9F6]">
           <div ref={mapContainerRef} className="absolute inset-0 w-full h-full outline-none" />
           
           {/* Edge gradient overlays to seamlessly blend map into background */}

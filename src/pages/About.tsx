@@ -6,7 +6,7 @@ export default function About() {
   return (
     <main className="relative w-full min-h-screen bg-[#FAF9F6] text-[#1a2219] overflow-x-hidden antialiased">
       {/* Simple dark header for sub-pages */}
-      <nav className="relative top-0 left-0 right-0 w-full z-50 px-6 md:px-16 py-8 bg-[#111611]">
+      <nav className="relative top-0 left-0 right-0 w-full z-50 px-4 sm:px-6 md:px-16 py-5 sm:py-8 bg-[#111611]">
         <div className="mx-auto max-w-7xl flex items-center justify-between">
           <Link to="/" className="flex items-center gap-2.5 cursor-pointer transition-transform duration-200 hover:scale-105">
             <div className="flex items-center justify-center w-8 h-8 rounded-full shadow-md bg-white">
